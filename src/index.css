@@ -1,0 +1,328 @@
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  background: #f5f7f3;
+  color: #192b23;
+  font: 16px/1.55 system-ui, sans-serif
+}
+
+header {
+  border-bottom: 1px solid #d7dfd7;
+  background: #fff
+}
+
+nav,
+main {
+  width: min(1080px, calc(100% - 40px));
+  margin: auto
+}
+
+nav {
+  padding: 18px 0;
+  font: bold 25px Georgia, serif
+}
+
+main {
+  padding: 36px 0 56px
+}
+
+.hero {
+  background: #183b30;
+  color: #fff;
+  border-radius: 18px;
+  padding: clamp(26px, 6vw, 64px);
+  margin-bottom: 32px
+}
+
+.hero h1 {
+  font: normal clamp(42px, 7vw, 76px)/1 Georgia, serif;
+  margin: 0 0 14px
+}
+
+.hero p {
+  margin: 0;
+  color: #dfebe2
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 26px;
+  align-items: start
+}
+
+form,
+article {
+  background: #fff;
+  border: 1px solid #d7dfd7;
+  border-radius: 14px;
+  padding: 23px
+}
+
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  margin: 0 0 18px
+}
+
+h2 {
+  font-size: 27px
+}
+
+h3 {
+  font-size: 24px;
+  margin: 7px 0 10px;
+  overflow-wrap: anywhere
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 14px 0 5px
+}
+
+input,
+textarea {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  padding: 10px;
+  border: 1px solid #9eaea1;
+  border-radius: 8px;
+  background: #fafcf9
+}
+
+textarea {
+  min-height: 135px;
+  resize: vertical
+}
+
+
+
+button {
+  font: 600 14px system-ui;
+  cursor: pointer;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: white;
+  color: #234235;
+  border: 1px solid #b9c8be
+}
+
+button:hover {
+  background: #eaf2ec
+}
+
+button.primary {
+  background: #235340;
+  color: #fff;
+  border-color: #235340
+}
+
+button.primary:hover {
+  background: #183b30
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px
+}
+
+.danger {
+  color: #912b27
+}
+
+article {
+  margin-bottom: 12px
+}
+
+article p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0
+}
+
+time {
+  color: #52655b;
+  font-size: 13px
+}
+
+#status {
+  color: #345848;
+  margin: 10px 0 0
+}
+
+#status:empty {
+  margin: 0
+}
+
+[hidden] {
+  display: none !important
+}
+
+@media(max-width:700px) {
+  .layout {
+    grid-template-columns: 1fr
+  }
+
+  main {
+    padding-top: 22px
+  }
+}
+
+/* Visual accents */
+body {
+  background: #f4f6f1;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #3b755b;
+}
+
+.hero {
+  background: radial-gradient(ellipse at top right, #356b53, transparent 72%), #183b30;
+  box-shadow: 0 10px 24px #183b301c;
+}
+
+.hero h1 {
+  letter-spacing: -.035em;
+}
+
+form,
+article {
+  padding: clamp(18px, 3vw, 26px);
+  box-shadow: 0 3px 12px #183b300b;
+}
+
+form {
+  border-top: 3px solid #4d8166;
+}
+
+article+article {
+  margin-top: 14px;
+}
+
+article p {
+  color: #35483e;
+}
+
+article .actions {
+  border-top: 1px solid #e7ede7;
+  padding-top: 12px;
+}
+
+article .actions button {
+  border-color: transparent;
+}
+
+.like {
+  background: #edf4ee;
+}
+
+.like[aria-pressed="true"] {
+  background: #d7eadc;
+}
+
+.danger:hover {
+  background: #fcece9;
+}
+
+:where(button, input, textarea):focus-visible {
+  outline: 2px solid #3b755b;
+  outline-offset: 3px;
+}
+
+#theme-toggle {
+  margin-inline-start: auto;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-theme="dark"] body {
+  background: #101813;
+  color: #ecf4ed;
+}
+
+[data-theme="dark"] header,
+[data-theme="dark"] form,
+[data-theme="dark"] article {
+  background: #1a2820;
+  border-color: #3a5144;
+}
+
+[data-theme="dark"] form {
+  border-top-color: #78b394;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea {
+  background: #142019;
+  border-color: #627d6c;
+}
+
+[data-theme="dark"] ::placeholder {
+  color: #a9bdaf;
+}
+
+[data-theme="dark"] article p,
+[data-theme="dark"] time,
+[data-theme="dark"] #status {
+  color: #bdd0c1;
+}
+
+[data-theme="dark"] article .actions {
+  border-color: #3a5144;
+}
+
+[data-theme="dark"] button {
+  background: #263a2e;
+  border-color: #5d7867;
+  color: #e2f1e6;
+}
+
+[data-theme="dark"] button:hover {
+  background: #354f40;
+}
+
+[data-theme="dark"] button.primary {
+  background: #9cd4b1;
+  color: #112219;
+}
+
+[data-theme="dark"] button.primary:hover {
+  background: #b7e5c7;
+}
+
+[data-theme="dark"] .like[aria-pressed="true"] {
+  background: #385d49;
+}
+
+[data-theme="dark"] .danger {
+  color: #ffc1bb;
+}
+
+[data-theme="dark"] .danger:hover {
+  background: #543633;
+}
+
+[data-theme="dark"] :where(button, input, textarea):focus-visible {
+  outline-color: #a2dabc;
+}

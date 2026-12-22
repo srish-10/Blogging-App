@@ -1,0 +1,31 @@
+.header {
+  width: 100%;
+}
+
+.inner {
+  width: min(1080px, calc(100% - 40px));
+  margin-inline: auto;
+  padding-block: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: bold 25px Georgia, serif;
+}
+
+.brand::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #3b755b;
+}
+
+.toggle {
+  margin-inline-start: auto;
+}

@@ -1,0 +1,7 @@
+.hero {
+    background: radial-gradient(ellipse at top right, #356b53, transparent 72%),
+                #183b30;
+
+    box-shadow: 0 10px 24px #183b301c;
+}
+
